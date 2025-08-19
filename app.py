@@ -1,6 +1,6 @@
 # CELL 2: Write the app to app.py
 
-%%writefile app.py
+
 
 import streamlit as st
 from transformers import pipeline
@@ -194,4 +194,5 @@ st.markdown("---")
 st.caption("""
 ⚠️ **Disclaimer**: This tool is for educational and supportive purposes only.  
 It does not replace professional diagnosis or treatment. Always consult a licensed mental health provider.
+
 """)
